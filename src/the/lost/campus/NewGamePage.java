@@ -1,11 +1,15 @@
-/*
- * To change this license header, choose License Headers in Project Properties.
- * To change this template file, choose Tools | Templates
- * and open the template in the editor.
- */
 package the.lost.campus;
 
-import the.lost.campus.Maze.Maze;
+
+
+
+
+import javax.swing.JFrame;
+import the.lost.campus.GAMESAMPLE;
+import the.lost.campus.Maze.MazeGame;
+import the.lost.campus.Platformer.PlatformGame;
+
+
 
 /**
  *
@@ -79,13 +83,31 @@ public class NewGamePage extends javax.swing.JFrame {
     }//GEN-LAST:event_jButton1ActionPerformed
 
     private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
-         this.setVisible(false);
-     Maze nextPanel = new Maze();
-     nextPanel.setVisible(true);
+                                            
+                                           
+    // 1. Hide the menu
+    this.setVisible(false); 
+    
+    // 2. Just launch the MazeGame directly
+    // Do NOT create a new JFrame here because MazeGame is already one
+    MazeGame game = new MazeGame();
+    game.setVisible(true);
+
+
     }//GEN-LAST:event_jButton2ActionPerformed
 
     private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
-        // TODO add your handling code here:
+                                       
+    this.setVisible(false);
+
+    JFrame frame = new JFrame("Math Runner Pro");
+    frame.add(new PlatformGame());   // add the JPanel
+    frame.pack();
+    frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+    frame.setLocationRelativeTo(null);
+    frame.setVisible(true);
+
+
     }//GEN-LAST:event_jButton3ActionPerformed
 
     /**

@@ -37,6 +37,23 @@ public class HomePage1 extends javax.swing.JFrame {
     private void initComponents() {
 
         jLabel4 = new javax.swing.JLabel();
+        jLabel7 = new javax.swing.JLabel();
+        jPanel2 = new javax.swing.JPanel();
+        jLabel1 = new javax.swing.JLabel();
+        jPanel3 = new javax.swing.JPanel();
+        jLabel10 = new javax.swing.JLabel();
+        jLabel12 = new javax.swing.JLabel();
+        jLabel2 = new javax.swing.JLabel();
+        jLabel5 = new javax.swing.JLabel();
+        jLabel6 = new javax.swing.JLabel();
+        jLabel15 = new javax.swing.JLabel();
+        jLabel16 = new javax.swing.JLabel();
+        jLabel18 = new javax.swing.JLabel();
+        jLabel19 = new javax.swing.JLabel();
+        jLabel20 = new javax.swing.JLabel();
+        jLabel22 = new javax.swing.JLabel();
+        jLabel23 = new javax.swing.JLabel();
+        jLabel24 = new javax.swing.JLabel();
         jButton1 = new javax.swing.JButton();
         jButton2 = new javax.swing.JButton();
         UN = new javax.swing.JTextField();
@@ -44,12 +61,71 @@ public class HomePage1 extends javax.swing.JFrame {
         jLabel8 = new javax.swing.JLabel();
         jLabel9 = new javax.swing.JLabel();
         PW1 = new javax.swing.JPasswordField();
-        jLabel7 = new javax.swing.JLabel();
+        jPanel1 = new javax.swing.JPanel();
+        jLabel17 = new javax.swing.JLabel();
+        jCheckBox1 = new javax.swing.JCheckBox();
 
         jLabel4.setText("jLabel4");
 
+        jLabel7.setBackground(new java.awt.Color(0, 0, 0));
+        jLabel7.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel7.setIcon(new javax.swing.ImageIcon(getClass().getResource("/the/lost/campus/Untitled design.jpg"))); // NOI18N
+        jLabel7.setText("jLabel7");
+
+        jPanel2.add(jLabel1);
+
+        jLabel10.setIcon(new javax.swing.ImageIcon(getClass().getResource("/the/lost/campus/Untitled design.jpg"))); // NOI18N
+        jLabel10.setText("jLabel7");
+
+        jLabel12.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel12.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel12.setText("Doesnt have an account register here:");
+
+        jLabel2.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel2.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel2.setText("Doesnt have an account register here:");
+
+        jLabel5.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel5.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel5.setText("Doesnt have an account register here:");
+
+        jLabel6.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel6.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel6.setText("Doesnt have an account register here:");
+
+        jLabel15.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel15.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel15.setText("Doesnt have an account register here:");
+
+        jLabel16.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel16.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel16.setText("Doesnt have an account register here:");
+
+        jLabel18.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel18.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel18.setText("Doesnt have an account register here:");
+
+        jLabel19.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel19.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel19.setText("Doesnt have an account register here:");
+
+        jLabel20.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel20.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel20.setText("Doesnt have an account register here:");
+
+        jLabel22.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel22.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel22.setText("Doesnt have an account register here:");
+
+        jLabel23.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel23.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel23.setText("Doesnt have an account register here:");
+
+        jLabel24.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel24.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel24.setText("Doesnt have an account register here:");
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setPreferredSize(new java.awt.Dimension(400, 500));
         getContentPane().setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         jButton1.setFont(new java.awt.Font("Felix Titling", 1, 12)); // NOI18N
@@ -59,7 +135,7 @@ public class HomePage1 extends javax.swing.JFrame {
                 jButton1ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(80, 300, 90, 30));
+        getContentPane().add(jButton1, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 280, 90, 30));
 
         jButton2.setFont(new java.awt.Font("Felix Titling", 1, 12)); // NOI18N
         jButton2.setText("Cancel");
@@ -68,7 +144,7 @@ public class HomePage1 extends javax.swing.JFrame {
                 jButton2ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(210, 300, 100, 30));
+        getContentPane().add(jButton2, new org.netbeans.lib.awtextra.AbsoluteConstraints(210, 280, 100, 30));
 
         UN.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -84,20 +160,32 @@ public class HomePage1 extends javax.swing.JFrame {
                 jButton3ActionPerformed(evt);
             }
         });
-        getContentPane().add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(140, 360, 110, 30));
+        getContentPane().add(jButton3, new org.netbeans.lib.awtextra.AbsoluteConstraints(120, 380, 110, 30));
 
         jLabel8.setFont(new java.awt.Font("DialogInput", 1, 24)); // NOI18N
+        jLabel8.setForeground(new java.awt.Color(0, 0, 0));
         jLabel8.setText("Username");
-        getContentPane().add(jLabel8, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 170, 120, -1));
+        getContentPane().add(jLabel8, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 180, 120, -1));
 
         jLabel9.setFont(new java.awt.Font("DialogInput", 1, 24)); // NOI18N
+        jLabel9.setForeground(new java.awt.Color(0, 0, 0));
         jLabel9.setText("Password");
-        getContentPane().add(jLabel9, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 230, -1, -1));
+        getContentPane().add(jLabel9, new org.netbeans.lib.awtextra.AbsoluteConstraints(40, 220, -1, -1));
         getContentPane().add(PW1, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 230, 130, 30));
+        getContentPane().add(jPanel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(0, 20, -1, -1));
 
-        jLabel7.setIcon(new javax.swing.ImageIcon(getClass().getResource("/the/lost/campus/Untitled design.jpg"))); // NOI18N
-        jLabel7.setText("jLabel7");
-        getContentPane().add(jLabel7, new org.netbeans.lib.awtextra.AbsoluteConstraints(-310, -20, 720, 1350));
+        jLabel17.setFont(new java.awt.Font("Ebrima", 3, 14)); // NOI18N
+        jLabel17.setForeground(new java.awt.Color(0, 0, 0));
+        jLabel17.setText("Doesnt have an account register here:");
+        getContentPane().add(jLabel17, new org.netbeans.lib.awtextra.AbsoluteConstraints(50, 340, 270, 40));
+
+        jCheckBox1.setText("Login as admin");
+        jCheckBox1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jCheckBox1ActionPerformed(evt);
+            }
+        });
+        getContentPane().add(jCheckBox1, new org.netbeans.lib.awtextra.AbsoluteConstraints(60, 320, -1, -1));
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
@@ -107,22 +195,14 @@ public class HomePage1 extends javax.swing.JFrame {
     }//GEN-LAST:event_jButton2ActionPerformed
 
     private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
-        try{
-            String sql = "INSERT INTO `login` "
-            +  "       (`Username`, `Password`) "
-            + "VALUES (?,?)";
-            Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/thelostcampus?","root","");
-            PreparedStatement pst = con.prepareStatement(sql);
+  registerpage1 secondForm = new registerpage1();
+    
+  
+    secondForm.setVisible(true);
+    
+    
+    this.setVisible(false);
 
-            pst.setString(1,UN.getText());
-            pst.setString(2,PW1.getText());
-
-            pst.executeUpdate();
-            JOptionPane.showMessageDialog(null,"Registered Successfully");
-
-        }catch (SQLException | HeadlessException e){
-            JOptionPane.showMessageDialog(null, e);
-        }        // TODO add your handling code here:0.
     }//GEN-LAST:event_jButton3ActionPerformed
 
     private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton1ActionPerformed
@@ -142,7 +222,7 @@ public class HomePage1 extends javax.swing.JFrame {
                 home.show();
             }else
             JOptionPane.showMessageDialog(this,"username or password is incorrect");
-            UN.setText("");
+        UN.setText("");
             PW1.setText("");
             con.close();
         }catch(HeadlessException | ClassNotFoundException | SQLException e){
@@ -154,6 +234,13 @@ public class HomePage1 extends javax.swing.JFrame {
     private void UNActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_UNActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_UNActionPerformed
+
+    private void jCheckBox1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jCheckBox1ActionPerformed
+          dispose();
+            Admin home = new Admin();
+            home.show();
+        
+    }//GEN-LAST:event_jCheckBox1ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -197,9 +284,28 @@ public class HomePage1 extends javax.swing.JFrame {
     private javax.swing.JButton jButton1;
     private javax.swing.JButton jButton2;
     private javax.swing.JButton jButton3;
+    private javax.swing.JCheckBox jCheckBox1;
+    private javax.swing.JLabel jLabel1;
+    private javax.swing.JLabel jLabel10;
+    private javax.swing.JLabel jLabel12;
+    private javax.swing.JLabel jLabel15;
+    private javax.swing.JLabel jLabel16;
+    private javax.swing.JLabel jLabel17;
+    private javax.swing.JLabel jLabel18;
+    private javax.swing.JLabel jLabel19;
+    private javax.swing.JLabel jLabel2;
+    private javax.swing.JLabel jLabel20;
+    private javax.swing.JLabel jLabel22;
+    private javax.swing.JLabel jLabel23;
+    private javax.swing.JLabel jLabel24;
     private javax.swing.JLabel jLabel4;
+    private javax.swing.JLabel jLabel5;
+    private javax.swing.JLabel jLabel6;
     private javax.swing.JLabel jLabel7;
     private javax.swing.JLabel jLabel8;
     private javax.swing.JLabel jLabel9;
+    private javax.swing.JPanel jPanel1;
+    private javax.swing.JPanel jPanel2;
+    private javax.swing.JPanel jPanel3;
     // End of variables declaration//GEN-END:variables
 }
